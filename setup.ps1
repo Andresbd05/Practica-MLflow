@@ -1,4 +1,4 @@
-﻿# Entorno del ejercicio de crédito (Windows PowerShell)
+﻿# Entorno del ejercicio de homicidios por zona (Windows PowerShell)
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip

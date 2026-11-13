@@ -7,3 +7,5 @@ __pycache__/
 .env
 model/
 predicciones.csv
+# copia del modelo que genera "mlflow models generate-dockerfile"; el Dockerfile sí va a Git
+docker/model_dir/
